@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.pkl
+# Yahoo Finance data: re-download with `make data` rather than redistribute
+data/
+.DS_Store

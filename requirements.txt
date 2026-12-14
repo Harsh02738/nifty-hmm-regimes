@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn
+hmmlearn
+statsmodels
+yfinance
+pyarrow
+joblib
+arch
+reportlab
+pytest
